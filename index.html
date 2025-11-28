@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"
+/>
+<title>My Portfolio</title>
+<link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+<header id="hero">
+<video autoplay loop muted id="video-background">
+<source src="sample.mp4" type="video/mp4">
+Your browser does not support the video tag.
+</video>
+<nav class="navbar">
+<span class="logo">My Portfolio</span>
+<ul class="nav-links">
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<button class="menu-toggle" aria-expanded="false" aria-label="Toggle
+navigation" id="menu-button">
+☰
+</button>
+</nav>
+<div class="hero-content">
+
+<h1>Shiwen Mahaju</h1>
+<p>Frontend Developer & UI/UX Enthusiast</p>
+</div>
+</header>
+<section id="about">
+<h2>About Me</h2>
+<p>
+Hi, I’m Shiwen Mahaju — a passionate and self-driven developer who
+loves turning ideas into real, working projects. I enjoy building clean,
+responsive, and user-friendly web applications using HTML, CSS, and
+JavaScript. Every day, I try to learn something new, improve my logic, and
+create projects that help me grow as a full-stack developer. I believe in
+consistency, simplicity, and learning by building.
+</p>
+</section>
+<section id="skills">
+<h2>Skills</h2>
+<div class="skills-container">
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">React</div>
+</div>
+</section>
+<section id="projects">
+<h2>Projects</h2>
+<div id="projects-grid">
+<div class="project-card">Project 1</div>
+<div class="project-card">Project 2</div>
+<div class="project-card">Project 3</div>
+</div>
+
+</section>
+<section id="contact">
+<h2>Contact Me</h2>
+<form id="contact-form-id">
+<input type="text" id="name" placeholder="Your Name" required />
+<input type="email" id="email" placeholder="Your Email" required />
+<textarea id="message" placeholder="Your Message"></textarea>
+<button type="submit">Send Message</button>
+</form>
+<div id="form-message"></div>
+</section>
+<footer>
+<p>© Shiwen Mahaju – All rights reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
